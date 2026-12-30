@@ -1,0 +1,15 @@
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+*.pem
+*.p12
+.blood/
+.env
+.env.*
+/bloodvpn
+/bloodvpn.json
+wintun.dll
+relay-worker/node_modules/
+relay-worker/.wrangler/
